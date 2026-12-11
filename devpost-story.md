@@ -4,6 +4,8 @@ Buying a gift for someone you like is a small optimisation problem with no data:
 
 So we built the version we actually wanted: three elves with different priorities arguing over a real catalogue, and Santa making a final call he has to justify in numbers.
 
+**Team:** 한지유 (Jiyu Han) — working solo.
+
 ## What it does
 
 Santa's Workshop Gift Finder takes a brief — who the gift is for, up to five interests (or free text like "plays guitar badly, loves her cat"), and a budget from $10 to $200 — and returns a small council:
