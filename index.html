@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santa's Workshop Gift Finder</title>
+<meta name="description" content="Three arguing elves, one budget, one Santa. A gift finder that shows its working.">
+<link rel="stylesheet" href="css/app.css">
+<link rel="icon" href="icons/gift.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#brief">Skip to the brief</a>
+
+<div class="snow" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">AI Sprouts Winter Hackathon · one-day build</p>
+    <h1>Santa's Workshop <span>Gift Finder</span></h1>
+    <p class="lede">
+      Tell the workshop who the gift is for and what you can spend. Three elves argue over it —
+      Practical, Sentimental and Chaotic — and Santa makes one final call, with his reasons.
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="brief" class="card brief" aria-labelledby="briefTitle">
+    <h2 id="briefTitle">The brief</h2>
+
+    <div class="grid">
+      <div class="field">
+        <label for="recipient">Who is it for?</label>
+        <input id="recipient" type="text" autocomplete="off" placeholder="e.g. my sister, Dad, Sam from class">
+      </div>
+
+      <div class="field">
+        <label for="relationship">And who is that to you?</label>
+        <select id="relationship">
+          <option value="family">family</option>
+          <option value="friend">a friend</option>
+          <option value="partner">a partner</option>
+          <option value="colleague">a colleague or classmate</option>
+          <option value="teacher">a teacher</option>
+        </select>
+      </div>
+    </div>
+
+    <fieldset class="field">
+      <legend>What do they actually spend their time on? <span class="hint">pick up to five</span></legend>
+      <div id="interests" class="chips"></div>
+    </fieldset>
+
+    <div class="grid">
+      <div class="field">
+        <label for="notes">Anything else? <span class="hint">optional — a hobby, a thing they never buy themselves</span></label>
+        <input id="notes" type="text" autocomplete="off" placeholder="e.g. plays guitar badly, loves their cat, hates clutter">
+      </div>
+
+      <div class="field">
+        <label for="budget">Budget: <output id="budgetOut" for="budget">$40</output></label>
+        <input id="budget" type="range" min="10" max="200" step="5" value="40">
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="summonBtn" class="btn primary" type="button">Send it to the workshop</button>
+      <button id="surpriseBtn" class="btn ghost" type="button">Surprise me</button>
+      <button id="listBtn" class="btn ghost" type="button" aria-expanded="false" aria-controls="savedList">
+        Gift list <span id="listCount" class="badge">0</span>
+      </button>
+    </div>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="savedList" class="card saved" aria-labelledby="savedTitle" hidden>
+    <h2 id="savedTitle">Gift list</h2>
+    <p class="hint">Saved on this device only. Nothing is sent anywhere.</p>
+    <ul id="savedItems" class="saved-items"></ul>
+    <button id="clearList" class="btn ghost small" type="button">Clear the list</button>
+  </section>
+
+  <section id="workshop" class="workshop" aria-labelledby="workshopTitle" hidden>
+    <h2 id="workshopTitle" class="sr-only">The workshop</h2>
+
+    <div id="elves" class="elves" aria-live="polite"></div>
+
+    <section class="verdict" aria-labelledby="verdictTitle">
+      <p class="verdict-kicker">Santa's decision</p>
+      <h3 id="verdictTitle"><span id="pickName">—</span> <span id="pickPrice" class="price"></span></h3>
+      <p id="pickNote" class="pick-note"></p>
+      <p id="santaReason" class="reason"></p>
+      <div class="verdict-actions">
+        <button id="againBtn" class="btn primary" type="button">Ask the elves again</button>
+        <button id="saveBtn" class="btn" type="button">Save to the gift list</button>
+        <button id="copyBtn" class="btn ghost" type="button">Copy the shortlist</button>
+      </div>
+    </section>
+
+    <section class="shortlist" aria-labelledby="shortlistTitle">
+      <h3 id="shortlistTitle">On the sleigh</h3>
+      <ul id="shortlist" class="shortlist-list"></ul>
+    </section>
+  </section>
+
+  <section class="about card" aria-labelledby="aboutTitle">
+    <h2 id="aboutTitle">How the elves work</h2>
+    <p>
+      Each elf is a different scoring function over the same shelf of 80 gifts. Pip weights durability
+      and value for the money; Maren weights fit with what the person talks about and whether the
+      object holds a memory; Ziggy weights surprise and delight, and is suspicious of anything
+      sensible. Santa combines the three, keeps the budget as a hard limit, and explains his choice in
+      the same terms the elves used.
+    </p>
+    <p>
+      The debate text is generated from the numbers the elves actually scored — no invented praise, no
+      fake reviews. Your brief is parsed locally: interests become tags, free text is matched against a
+      small synonym map, and nothing leaves the page.
+    </p>
+    <p class="tiny">
+      No API keys, no accounts, no tracking. Everything here runs in the browser, which is also why it
+      works on a school laptop with the Wi-Fi off.
+    </p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Built for AI Sprouts Winter Hackathon 2026 · <a href="https://github.com/hadangs516/giftfinder">source</a></p>
+</footer>
+
+<script src="js/catalog.js"></script>
+<script src="js/elves.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
