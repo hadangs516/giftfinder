@@ -239,14 +239,21 @@
       picks[key] = { gift: chosen, score: ranked.find(r => r.gift === chosen).score };
     }
 
-    // Santa weighs all three voices and the brief itself
+    // Santa weighs the three voices, then the brief itself: a gift at least one
+    // elf championed carries the argument it won, two champions carry more.
+    const champions = {};
+    for (const key of Object.keys(picks)) {
+      const id = picks[key].gift.id;
+      champions[id] = (champions[id] || 0) + 1;
+    }
     const santaScore = (g) =>
-      0.42 * (g.fit || 0) +
-      0.18 * g.traits.sentimental +
-      0.18 * g.traits.practical +
-      0.12 * g.traits.fun +
-      0.10 * valueOf(g, ctx.budget) +
-      (g.price === 0 ? 0.03 : 0);
+      0.34 * (g.fit || 0) +
+      0.14 * g.traits.sentimental +
+      0.14 * g.traits.practical +
+      0.10 * g.traits.fun +
+      0.08 * valueOf(g, ctx.budget) +
+      0.14 * Math.min(1, (champions[g.id] || 0) / 2) +
+      (g.price === 0 ? 0.02 : 0);
 
     const finalists = pool
       .slice()
