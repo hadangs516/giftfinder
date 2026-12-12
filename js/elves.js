@@ -317,7 +317,13 @@
     else if (gift.traits.fun > 0.8) bits.push('It is genuinely fun, and being fun is allowed.');
     if (gift.price === 0) bits.push('And it costs nothing but your time, which is the rarer thing.');
     const alt = finalists.find(f => f.gift !== gift);
-    if (alt) bits.push(`If ${who} would rather have something sensible, ${alt.gift.name} is on the sleigh too.`);
+    if (alt) {
+      const t = alt.gift.traits;
+      const altWord = t.sentimental > 0.7 ? 'more sentimental'
+        : t.practical > 0.8 ? 'more practical'
+        : t.fun > 0.8 ? 'sillier' : 'different';
+      bits.push(`If ${who} would rather have something ${altWord}, ${alt.gift.name} is on the sleigh too.`);
+    }
     return bits.join(' ');
   }
 
