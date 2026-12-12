@@ -89,10 +89,10 @@
     ['Fridge magnet set from their travels', 15, ['keepsake', 'travel', 'fun'], 0.2, 0.75, 0.5, 0.5, 'a map on a kitchen appliance'],
     ['Language flashcard deck', 22, ['study', 'language', 'reading'], 0.8, 0.4, 0.45, 0.35, 'ten minutes a day, then a conversation'],
     ['Pocket voice recorder', 46, ['music', 'tech', 'creative', 'study'], 0.75, 0.55, 0.6, 0.4, 'ideas caught before they evaporate'],
-    ['Bar of good chocolate', 8, ['food', 'treat', 'cosy', 'home'], 0.2, 0.6, 0.8, 0.3, 'the one present nobody has to be talked into'],
-    ['Sticker and postcard pack', 6, ['art', 'fun', 'travel', 'creative'], 0.3, 0.55, 0.75, 0.5, 'a shoebox of small good things'],
+    ['Bar of good chocolate', 8, ['food', 'treat', 'cosy', 'home'], 0.15, 0.5, 0.7, 0.3, 'the one present nobody has to be talked into'],
+    ['Sticker and postcard pack', 6, ['art', 'fun', 'travel', 'creative'], 0.2, 0.4, 0.65, 0.5, 'a shoebox of small good things'],
     ['Pocket hand warmers, pair', 9, ['winter', 'practical', 'outdoors', 'commute'], 0.9, 0.35, 0.4, 0.3, 'warm hands in February'],
-    ['Small bag of good coffee beans', 10, ['coffee', 'food', 'morning', 'kitchen'], 0.85, 0.4, 0.55, 0.35, 'a better Monday, one cup at a time'],
+    ['Small bag of good coffee beans', 10, ['coffee', 'food', 'morning', 'kitchen'], 0.6, 0.3, 0.45, 0.35, 'a better Monday, one cup at a time'],
     ['Emergency kit for the car', 45, ['practical', 'car', 'safety'], 1.0, 0.3, 0.2, 0.2, 'the gift you hope is never opened']
   ];
 
