@@ -183,6 +183,7 @@ input[type="range"] { width: 100%; accent-color: var(--green); min-height: 32px;
 .verdict .price { font-size: 20px; color: var(--green); font-family: var(--sans); font-weight: 700; }
 .pick-note { margin: 6px 0 12px; color: var(--muted); font-style: italic; }
 .reason { margin: 0 0 18px; font-size: 16.5px; max-width: 66ch; }
+.hackathon-note { margin: -8px 0 18px; font-size: 13px; color: var(--muted); letter-spacing: .02em; }
 .verdict-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
 /* ---------- shortlist ---------- */

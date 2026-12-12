@@ -26,7 +26,7 @@ Play: https://hadangs516.github.io/giftfinder/ · Built for the **AI Sprouts Win
 
 No API key is required or used, which also means nothing in this repository needs a secret.
 
-* **Shelf**: `js/catalog.js` — 80 gifts with price, tags and four trait scores (practical,
+* **Shelf**: `js/catalog.js` — 81 gifts with price, tags and four trait scores (practical,
   sentimental, fun, unique). Every number is data the elves can argue with.
 * **Understanding the brief**: `js/elves.js` turns interests into tags and matches free text against a
   small synonym map ("guitar" → music, "cat" → animals).

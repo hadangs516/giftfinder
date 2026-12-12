@@ -87,6 +87,8 @@
     ['Vinyl storage crate', 36, ['music', 'home', 'practical'], 0.85, 0.5, 0.3, 0.35, 'for the collection that outgrew the shelf'],
     ['Instant camera + film', 70, ['photography', 'fun', 'friends', 'creative'], 0.3, 0.8, 0.95, 0.7, 'a photo you can hand to someone'],
     ['Fridge magnet set from their travels', 15, ['keepsake', 'travel', 'fun'], 0.2, 0.75, 0.5, 0.5, 'a map on a kitchen appliance'],
+    ['Language flashcard deck', 22, ['study', 'language', 'reading'], 0.8, 0.4, 0.45, 0.35, 'ten minutes a day, then a conversation'],
+    ['Pocket voice recorder', 46, ['music', 'tech', 'creative', 'study'], 0.75, 0.55, 0.6, 0.4, 'ideas caught before they evaporate'],
     ['Emergency kit for the car', 45, ['practical', 'car', 'safety'], 1.0, 0.3, 0.2, 0.2, 'the gift you hope is never opened']
   ];
 
