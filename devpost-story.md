@@ -21,7 +21,7 @@ You can ask the elves again for a different argument, save a pick per person to 
 
 Vanilla HTML, CSS and JavaScript. No framework, no build step, no backend, no API key.
 
-* `js/catalog.js` — a shelf of 81 gifts, each with a price, tags and four trait scores (practical, sentimental, fun, unique). The elves can only argue with numbers that exist.
+* `js/catalog.js` — a shelf of 85 gifts, each with a price, tags and four trait scores (practical, sentimental, fun, unique). The elves can only argue with numbers that exist.
 * `js/elves.js` — the brief parser (interests → tags, free text → a small synonym map), three weighted utility functions, a diversity rule (an elf cannot champion an item another elf already claimed), Santa's final scoring, and the text generation for the debate.
 * `js/app.js` — the interface: chips, budget slider, elf cards, verdict, shortlist, saved list in localStorage.
 * Deterministic: the same brief and re-roll number always produce the same council, which makes the behaviour testable.
